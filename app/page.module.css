@@ -1,0 +1,151 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  animation: fadeUp 0.6s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  font-weight: 400;
+  color: var(--black);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.heading em {
+  font-style: italic;
+  color: var(--gray-500);
+}
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 32px;
+  background: var(--off-white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  animation: fadeUp 0.6s 0.1s ease both;
+}
+
+.googleLogo {
+  width: 160px;
+  height: auto;
+}
+
+.subtext {
+  font-size: 0.95rem;
+  color: var(--gray-500);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  animation: fadeUp 0.6s 0.15s ease both;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  animation: fadeUp 0.6s 0.2s ease both;
+}
+
+.btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 28px 20px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid transparent;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.btnIcon {
+  font-size: 2rem;
+  transition: transform 0.2s ease;
+  display: block;
+}
+
+.btnLabel {
+  color: inherit;
+  opacity: 0.85;
+}
+
+.btnLike {
+  background: var(--green-light);
+  border-color: #b8e8cc;
+  color: var(--green);
+}
+
+.btnLike:hover {
+  background: #e0f5ea;
+  border-color: var(--green);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.btnLike:hover .btnIcon {
+  transform: scale(1.15) rotate(-5deg);
+}
+
+.btnLike:active {
+  transform: translateY(0);
+}
+
+.btnDislike {
+  background: var(--red-light);
+  border-color: #f0c4be;
+  color: var(--red);
+}
+
+.btnDislike:hover {
+  background: #fce8e6;
+  border-color: var(--red);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.btnDislike:hover .btnIcon {
+  transform: scale(1.15) rotate(5deg);
+}
+
+.btnDislike:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 400px) {
+  .buttons {
+    flex-direction: column;
+  }
+}

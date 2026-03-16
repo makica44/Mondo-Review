@@ -1,0 +1,231 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 24px;
+}
+
+/* Shared card for success state */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: fadeUp 0.5s ease both;
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 480px;
+  width: 100%;
+  animation: fadeUp 0.5s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.back {
+  align-self: flex-start;
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  font-weight: 400;
+  padding: 4px 0;
+  transition: color 0.15s;
+}
+
+.back:hover {
+  color: var(--black);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5.5vw, 2.8rem);
+  font-weight: 400;
+  color: var(--black);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.heading em {
+  font-style: italic;
+  color: var(--gray-500);
+}
+
+.subtext {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  font-weight: 300;
+  margin-top: -12px;
+}
+
+/* Stars */
+.starsWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+}
+
+.star {
+  font-size: 2.6rem;
+  color: var(--gray-100);
+  line-height: 1;
+  padding: 0;
+  transition: color 0.15s ease, transform 0.15s ease;
+  cursor: pointer;
+}
+
+.star:hover,
+.starActive {
+  color: var(--gold);
+  transform: scale(1.1);
+}
+
+.ratingLabel {
+  font-size: 0.85rem;
+  color: var(--gold);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-800);
+  letter-spacing: 0.01em;
+}
+
+.optional {
+  font-weight: 300;
+  color: var(--gray-300);
+  font-size: 0.8rem;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid var(--gray-100);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  color: var(--black);
+  background: var(--off-white);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--gray-300);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--gray-500);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(120, 120, 112, 0.08);
+}
+
+.submitBtn {
+  padding: 16px 28px;
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  letter-spacing: 0.02em;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: var(--gray-800);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.submitBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.errorText {
+  font-size: 0.85rem;
+  color: var(--red);
+  text-align: center;
+}
+
+/* Success state */
+.successIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--green-light);
+  border: 1.5px solid #b8e8cc;
+  color: var(--green);
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.successHeading {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--black);
+}
+
+.successText {
+  font-size: 0.95rem;
+  color: var(--gray-500);
+  max-width: 300px;
+}
+
+.backBtn {
+  margin-top: 8px;
+  padding: 12px 28px;
+  border: 1.5px solid var(--gray-100);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  color: var(--gray-800);
+  font-weight: 400;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.backBtn:hover {
+  border-color: var(--gray-300);
+  background: var(--off-white);
+}
