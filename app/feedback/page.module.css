@@ -7,7 +7,6 @@
   padding: 24px;
 }
 
-/* Shared card for success state */
 .card {
   display: flex;
   flex-direction: column;
@@ -71,12 +70,31 @@
 .starsWrap {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: center;
+  gap: 16px;
+}
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 32px;
+  background: var(--off-white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  width: 100%;
+}
+
+.googleLogo {
+  width: 160px;
+  height: auto;
 }
 
 .stars {
   display: flex;
   gap: 8px;
+  justify-content: center;
 }
 
 .star {
