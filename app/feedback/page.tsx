@@ -70,14 +70,7 @@ export default function FeedbackPage() {
           ← Back
         </button>
 
-        <h1 className={styles.heading}>
-          We're sorry to
-          <br />
-          <em>hear that</em>
-        </h1>
-        <p className={styles.subtext}>
-          Help us do better — your feedback is private
-        </p>
+      
 
         {/* Google Logo + Stars */}
         <div className={styles.starsWrap}>
